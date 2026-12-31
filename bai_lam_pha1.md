@@ -11,31 +11,31 @@
 
 ## 4.1. Khung trang và thẻ ngữ nghĩa
 
-- [ ] lang, viewport, title (index.html); viewport (dat-banh.html)
-- [ ] header, nav, main, footer
-- [ ] Một h1; mỗi section có h2
-- [ ] alt cho ảnh; link Facebook mở tab mới
+- [X] lang, viewport, title (index.html); viewport (dat-banh.html)
+- [X] header, nav, main, footer
+- [X] Một h1; mỗi section có h2
+- [X] alt cho ảnh; link Facebook mở tab mới
 
 ## 4.2. Bảng
 
-- [ ] caption, thead, tbody, tfoot
-- [ ] rowspan, colspan
+- [X] caption, thead, tbody, tfoot
+- [X] rowspan, colspan
 
 ## 4.3. Biểu mẫu
 
-- [ ] Form trong dat-banh.html: method, action, đủ các ô theo bảng
-- [ ] Form tìm kiếm trong header
+- [X] Form trong dat-banh.html: method, action, đủ các ô theo bảng
+- [X] Form tìm kiếm trong header
 
 ## 4.4. CSS cơ bản
 
-- [ ] Liên kết style.css ở 2 trang
-- [ ] body, h1, liên kết menu
-- [ ] Sửa 3 lỗi ở khối SUA_LOI
+- [X] Liên kết style.css ở 2 trang
+- [X] body, h1, liên kết menu
+- [X] Sửa 3 lỗi ở khối SUA_LOI
 
 ## 4.5. Box Model và Position
 
-- [ ] box-sizing, .container, .card
-- [ ] .badge, header dính
+- [X] box-sizing, .container, .card
+- [X] .badge, header dính
 
 ## 4.6. Flexbox
 

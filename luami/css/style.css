@@ -1,26 +1,33 @@
 /* Lúa Mì Bakery – style.css. Viết tại các chỗ HOAN_THIEN, sửa tại SUA_LOI. Phần "Có sẵn" không cần sửa. */
 
 /* ===== Mục 4.5: box-sizing cho mọi phần tử ===== */
-/* HOAN_THIEN */
+* {
+  box-sizing: border-box;
+}
 
 /* ===== Mục 4.4: định dạng chung ===== */
 
 body {
   margin: 0;
-  /* HOAN_THIEN: font-family, color, line-height, background-color */
+  font-family: Arial, Helvetica, sans-serif;
+  color: #3f2a1d;
+  line-height: 1.6;
+  background-color: #fff8f0;
 }
 
 h1 {
-  /* HOAN_THIEN */
+  color: #b45309;
+  font-size: 2rem;
 }
 
 .main-nav a {
-  /* HOAN_THIEN */
+  color: #3f2a1d;
+  text-decoration: none;
 }
 
 /* SUA_LOI (Mục 4.4): 3 quy tắc dưới đây đang không cho kết quả như yêu cầu */
 .price {
-  color: b45309;
+  color: #b45309;
   font-weight: 700;
 }
 
@@ -44,12 +51,17 @@ btn {
 /* ===== Mục 4.5: Box Model và Position ===== */
 
 .container {
-  /* HOAN_THIEN */
+  width: 90%;
+  max-width: 1200;
+  text-align: center;
 }
 
 .card {
   flex-basis: 100%;
-  /* HOAN_THIEN */
+  padding: 1rem;
+  border: 1px solid #ead7c3;
+  border-radius: 10px;
+  background-color: #ffffff;
 }
 
 .badge {
@@ -59,13 +71,16 @@ btn {
   color: #ffffff;
   font-size: 0.875rem;
   font-weight: 700;
-  /* HOAN_THIEN */
+  top: 0.75rem;
+  left: 0.75rem;
 }
 
 .site-header {
   background-color: #ffffff;
   border-bottom: 1px solid #ead7c3;
-  /* HOAN_THIEN */
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
 
 /* ===== Mục 4.6: Flexbox ===== */
