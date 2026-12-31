@@ -1,11 +1,11 @@
 # BÀI LÀM PHA 1 – HACKATHON 01
 
 - **Mã đề:** 02
-- **Họ tên:**
-- **Lớp:**
-- **Link repository:**
-- **Hệ điều hành (Windows/macOS):**
-- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):**
+- **Họ tên:** Nguyễn Ngọc Duy Anh
+- **Lớp:** HCM-KS26-CNTT1
+- **Link repository:** https://github.com/Duyanh2k8/HCM-KS26-CNTT1_GDWeb_H01.git
+- **Hệ điều hành (Windows/macOS):** Windows
+- **Trình duyệt dùng để kiểm tra (Chrome/Edge…):** Chrome
 
 > Pha 1 chấm trực tiếp trên các file trong thư mục luami. Đánh dấu `[x]` vào các mục đã làm để tự kiểm tra.
 
