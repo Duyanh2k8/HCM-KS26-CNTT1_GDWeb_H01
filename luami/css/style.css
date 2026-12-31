@@ -262,3 +262,45 @@ tfoot td {
 
 /* ===== Mục 4.7 (Pha 2): Responsive, mobile-first ===== */
 /* PHA_2 */
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+.header-inner {
+  display: flex;
+  flex-direction: column;   /* xếp dọc */
+  align-items: stretch;     /* kéo hết chiều ngang */
+}
+
+.card-list {
+  display: flex;
+  flex-wrap: wrap;          /* hết chỗ thì xuống hàng */
+  gap: 16px;
+}
+
+.card {
+  flex-basis: 100%;         /* 1 thẻ mỗi hàng */
+}
+
+/* ===== TỪ 768px ===== */
+@media (min-width: 768px) {
+  .header-inner {
+    flex-direction: row;    /* xếp ngang */
+    align-items: center;    /* chỉnh theo đúng Mục 4.6 của bạn */
+  }
+  .card {
+    flex-basis: 48%;        /* 2 thẻ */
+  }
+}
+
+/* ===== TỪ 1024px ===== */
+@media (min-width: 1024px) {
+  .card {
+    flex-basis: 31%;        /* 3 thẻ */
+  }
+}
