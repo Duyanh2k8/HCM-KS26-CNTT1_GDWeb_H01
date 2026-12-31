@@ -5,7 +5,7 @@
 - **Lớp:** HCM-KS26-CNTT1
 - **Link repository:** https://github.com/Duyanh2k8/HCM-KS26-CNTT1_GDWeb_H01.git
 - **Công cụ AI đã dùng (ChatGPT/Claude/Gemini):** claude
-- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:**
+- **Link trò chuyện (Share), mỗi cuộc trò chuyện một dòng:** https://claude.ai/share/f76ce4d8-28a2-438b-bf18-3bdf540ac2af
 
 ## 4.7. Responsive mobile-first
 
